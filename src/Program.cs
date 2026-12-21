@@ -123,6 +123,7 @@ internal static class Program
             using (output)
             {
                 Serializer serializer = processor.NewSerializer(output);
+                serializer.SetOutputProperty(Serializer.OMIT_XML_DECLARATION, "yes");
                 evaluator.Run(serializer);
                 output.Flush();
             }

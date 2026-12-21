@@ -12,5 +12,8 @@
 
   <ItemGroup>
     <PackageReference Include="SaxonCS-HE" Version="13.1.0" />
+    <!-- Saxon discovers processor components and resolver functionality via reflection. -->
+    <TrimmerRootAssembly Include="SaxonCS-HE" />
+    <TrimmerRootAssembly Include="XmlResolver" />
   </ItemGroup>
 </Project>

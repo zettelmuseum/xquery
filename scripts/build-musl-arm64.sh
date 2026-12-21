@@ -36,6 +36,6 @@ if readelf -dW out/xquery-cli 2>/dev/null | grep -q NEEDED; then
   exit 1
 fi
 
-sh tests/smoke.sh ./out/xquery-cli
+sh -x tests/smoke.sh ./out/xquery-cli
 ./out/xquery-cli --version
 sha256sum out/xquery-cli > out/SHA256SUMS

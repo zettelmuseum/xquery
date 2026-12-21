@@ -3,7 +3,7 @@ set -eu
 
 cd /src
 
-apk add --no-cache clang lld build-base cmake binutils zlib-dev zlib-static icu-dev icu-static icu-data-full
+apk add --no-cache clang lld build-base cmake binutils file zlib-dev zlib-static icu-dev icu-static icu-data-full
 
 ICU_DATA="$(find /usr/share/icu -type f -name 'icudt*.dat' | head -n 1)"
 test -n "$ICU_DATA"

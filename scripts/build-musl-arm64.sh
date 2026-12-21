@@ -38,4 +38,4 @@ fi
 
 timeout 60 sh -x tests/smoke.sh ./out/xquery-cli
 ./out/xquery-cli --version
-sha256sum out/xquery-cli > out/SHA256SUMS
+(cd out && sha256sum xquery-cli > SHA256SUMS)
